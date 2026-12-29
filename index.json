@@ -1,0 +1,307 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-28",
+  "timezone": "America/Los_Angeles",
+  "horizon": "Next 12 months",
+  "observations": [
+    {
+      "date": "2026-11-21",
+      "score": 5,
+      "change": null,
+      "confidence": "N/A",
+      "status": "Baseline",
+      "summary": "Agreed baseline; not an empirical probability.",
+      "details": "5.00, no measured delta, no forecast confidence. Reference point selected by agreement, not empirical probability.",
+      "sources": []
+    },
+    {
+      "date": "2026-11-29",
+      "score": 4.4,
+      "change": -0.6,
+      "confidence": "Moderate",
+      "status": "Recovered · partial",
+      "summary": "Regional tensions in Europe, East Asia and the Middle East; legacy regional scoring.",
+      "details": "5.00 → 4.40 (−0.60; moderate confidence; period from baseline through November 29). Original regional contributions: Russia–Ukraine/NATO −0.10; China–Taiwan/US–China −0.10; Middle East −0.20; Korea 0.00; India–Pakistan −0.05; diplomacy/de-escalation +0.05; economic/maritime −0.05; cross-regional linkage −0.15. Original rationale included alliance expansion, Pakistan deployment, Russia–NATO frictions and Middle East tensions, alongside diplomatic counterevidence. The reported contributions sum to −0.60. This legacy adjustment exceeds today's ordinary weekly cap; retain it as reported, not as a new weighted rating. Original exact source links (Reuters/AP and others), underlying event particulars and full counterevidence are unavailable.",
+      "sources": []
+    },
+    {
+      "date": "2026-12-06",
+      "score": 4.2,
+      "change": -0.2,
+      "confidence": "Moderate",
+      "status": "Recovered · partial",
+      "summary": "European security pressure, Taiwan activity and Middle East tensions.",
+      "details": "4.40 → 4.20 (−0.20; moderate confidence; November 30–December 6). Original regional contributions: Russia–Ukraine/NATO −0.12; China–Taiwan/US −0.02; Middle East −0.05; Korea 0.00; India–Pakistan 0.00; cross-regional escalation −0.01. Reported rationale: Russian military infrastructure near Finland, limited prospects for Ukrainian settlement, Taiwan activity and Middle East pressure. The regional contributions sum to −0.20. Exact source links, original full counterevidence and six-weight calculations are unavailable; Reuters/AP and Taiwan's defense ministry were identified in the recovered summary.",
+      "sources": []
+    },
+    {
+      "date": "2026-12-13",
+      "score": 4.1,
+      "change": -0.1,
+      "confidence": "Moderate-low",
+      "status": "Recovered · partial",
+      "summary": "Nuclear signaling and Middle East tensions, partially offset by diplomacy.",
+      "details": "4.20 → 4.10 (−0.10; cumulative −0.90; moderate-low confidence). Original regional breakdown: Russia–Ukraine/NATO −0.05; China–Taiwan/US +0.02; Middle East −0.05; Korea 0.00; India–Pakistan 0.00; cross-regional linkage −0.02. Separate original seven-criterion breakdown: direct fighting −0.03; deployments 0.00; nuclear posture/signaling −0.05; alliances 0.00; diplomacy +0.05; economics/maritime −0.05; cross-regional −0.02. These are alternative breakdowns of the same −0.10, not additive. The original report excluded a pre-baseline September 30 Kaliningrad warning from new evidence, separately considered claimed nuclear readiness developments, Middle East escalation and diplomatic counterevidence. The reported readiness claim is not independently verified in this recovery. Exact original links and full report unavailable; Reuters/Sky News were identified. The formal six-weight Page model was established December 13; retain the legacy result rather than recalculate it.",
+      "sources": []
+    },
+    {
+      "date": "2026-12-20",
+      "score": 3.99,
+      "change": -0.11,
+      "confidence": "Moderate-low",
+      "status": "Recovered · partial",
+      "summary": "European spillover and Gulf/South Asian friction, partly offset by diplomacy.",
+      "details": "4.10 → 3.99 (raw −0.1125; displayed −0.11; cumulative −1.01; moderate-low confidence). The recovered six-factor weighted calculation is consistent with the current formula. Ratings and contributions in framework order: direct confrontation 0 (0.0000); alliances/spillover −2 (−0.1000); posture/nuclear 0 (0.0000); diplomacy +1 (+0.0375); economic/domestic −1 (−0.0250); structural −1 (−0.0250). 4.10 − 0.1125 = 3.9875, rounded to 3.99. Original rationale cited reported incidents involving vessels in Romanian waters and a drone incursion; maritime disruption in the Middle East; India–Pakistan border friction; and a Berlin eight-nation meeting as evidence of diplomatic engagement. Exact source references, attribution details and full original review are missing. Preserved as reported, not independently rescored.",
+      "sources": []
+    },
+    {
+      "date": "2026-12-27",
+      "score": 3.89,
+      "change": -0.1,
+      "confidence": "Moderate-low",
+      "status": "Recovered · provisional",
+      "summary": "European spillover into NATO territory; renewed Ukraine attacks after a temporary truce.",
+      "details": "3.99 → 3.89 (raw −0.1000; displayed −0.10; cumulative −1.11; moderate-low confidence; December 21–27). Originally designated provisional due to unrecovered earlier reports. Ratings in framework order: 0, −2, 0, 0, 0, 0. Contributions: 0.0000, −0.1000, 0.0000, 0.0000, 0.0000, 0.0000. The original report concentrated the adjustment in alliance spillover to avoid double-counting associated incidents. Finland and Poland reported airspace incursions, Moldova spillover was also cited; Russia–Ukraine attacks resumed after the Christmas truce. Counterevidence: deliberate targeting of NATO was not established; Polish authorities assessed possible inadvertent diversion; further holiday pauses and diplomatic efforts remained planned. Other geographic coverage was insufficient. The original risk pathway was accidental Russia–NATO escalation rather than demonstrated intent to start a major-power war.",
+      "sources": [
+        {
+          "label": "Finnish government, December 25",
+          "url": "https://valtioneuvosto.fi/en/-/president-and-ministerial-committee-on-foreign-and-security-policy-discuss-the-territorial-violation-on-23-december-2026"
+        },
+        {
+          "label": "Reuters, Poland, December 26",
+          "url": "https://www.reuters.com/business/aerospace-defense/poland-says-russian-drone-crashed-its-territory-2026-12-26/"
+        },
+        {
+          "label": "AP, Ukraine and Finland, December 26",
+          "url": "https://apnews.com/article/08ca5e9d0296462084e720b09efafcf0"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "score": 3.8,
+      "change": -0.09,
+      "confidence": "Moderate-low",
+      "status": "New · provisional",
+      "summary": "Caribbean escalation and diplomatic strain outweigh crisis-management counterevidence.",
+      "details": "3.89 → 3.80 (raw −0.0875; displayed −0.09; cumulative −1.20 from 5.00). Cutoff December 28, Pacific time; only evidence newly reported after the December 27 weekly review is assessed. This is the current working index, conditional on the recovered provisional chain, not a second December 27 weekly review. Keep this cutoff for the next weekly assessment so the same developments are not scored again.",
+      "sources": [
+        {
+          "label": "AP, December 28",
+          "url": "https://apnews.com/article/31f06da8fbbb543007301cf1b18bf8d1"
+        },
+        {
+          "label": "Reuters, Russian response, December 28",
+          "url": "https://www.reuters.com/world/americas/kremlin-calls-us-strike-cuba-an-unprovoked-act-aggression-that-may-hurt-us-2026-12-28/"
+        },
+        {
+          "label": "China Foreign Ministry, December 28",
+          "url": "https://www.fmprc.gov.cn/eng./xw/fyrbt/202612/t20261228_12087549.html"
+        },
+        {
+          "label": "Reuters, December 28",
+          "url": "https://www.reuters.com/world/middle-east/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended-2026-12-28/"
+        },
+        {
+          "label": "AP, December 28",
+          "url": "https://apnews.com/article/3e732799de30514f3e64668d156ed648"
+        },
+        {
+          "label": "Finnish presidency, December 28",
+          "url": "https://www.presidentti.fi/en/president-stubb-in-telephone-conversation-with-president-putin/"
+        },
+        {
+          "label": "Reuters, December 28",
+          "url": "https://www.reuters.com/business/aerospace-defense/presidents-finland-ukraine-discuss-russian-cruise-missile-incident-2026-12-28/"
+        },
+        {
+          "label": "AP, December 28",
+          "url": "https://apnews.com/article/3b830643ac825f3c5fafdb6bae79fd01"
+        },
+        {
+          "label": "Reuters, December 28",
+          "url": "https://www.reuters.com/world/europe/zelenskiy-says-russia-gearing-up-new-mass-attacks-infrastructure-2026-12-28/"
+        },
+        {
+          "label": "Reuters, December 28",
+          "url": "https://www.reuters.com/world/americas/cuba-calls-emergency-meeting-un-security-council-after-us-strikes-2026-12-28/"
+        },
+        {
+          "label": "Security Council Report, December 28",
+          "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php"
+        },
+        {
+          "label": "Taiwan MND",
+          "url": "https://www.mnd.gov.tw/en/Publication/88952"
+        }
+      ]
+    }
+  ],
+  "assessment": {
+    "date": "2026-12-28",
+    "priorScore": 3.89,
+    "rawDelta": -0.0875,
+    "status": "Provisional",
+    "summary": "Escalation in the Caribbean, tensions over Iran and continued conflict in Ukraine outweighed counterevidence from direct Finland–Russia crisis communication. A same-day recheck did not warrant any additional deduction.",
+    "confidence": "Confidence: moderate-low. Strong corroboration of Cuba action and Finland crisis contact; uncertain intent, future countermeasures, Iran maritime attribution and incomplete Asian/nuclear coverage. The index is a subjective bookkeeping measure, not a percentage or forecast certainty.",
+    "dimensions": [
+      {
+        "name": "Direct major-power confrontation",
+        "weight": 25,
+        "rating": 0,
+        "contribution": 0,
+        "rationale": "No verified new direct sustained fighting between major powers. U.S.–Cuba is not itself such a confrontation."
+      },
+      {
+        "name": "Alliances and spillover",
+        "weight": 20,
+        "rating": -1,
+        "contribution": -0.05,
+        "rationale": "U.S. action against Cuba adds a theater of tension with Beijing and Moscow; military intervention by either is not established."
+      },
+      {
+        "name": "Military posture and nuclear risk",
+        "weight": 20,
+        "rating": 0,
+        "contribution": 0,
+        "rationale": "No verified material change in major-power or nuclear readiness in the interval; Taiwan observations alone are not escalation."
+      },
+      {
+        "name": "Diplomacy and crisis management",
+        "weight": 15,
+        "rating": -1,
+        "contribution": -0.0375,
+        "rationale": "Iran's public conditions for talks and renewed Ukrainian attacks weaken near-term prospects; direct Finland–Russia contact and planned truces partially offset this."
+      },
+      {
+        "name": "Economic and domestic pressures",
+        "weight": 10,
+        "rating": 0,
+        "contribution": 0,
+        "rationale": "Existing blockade/shipping pressures remain serious but no separately verified material change is scored."
+      },
+      {
+        "name": "Structural escalation dynamics",
+        "weight": 10,
+        "rating": 0,
+        "contribution": 0,
+        "rationale": "Cross-theater concern is already reflected in spillover; no additional independent structural evidence."
+      }
+    ],
+    "developments": [
+      {
+        "name": "Caribbean",
+        "direction": "Worsening",
+        "summary": "U.S. strikes in Cuba and the rupture of diplomatic ties increased friction with China and Russia; military intervention by either has not been established.",
+        "sources": [
+          {
+            "label": "AP, December 28",
+            "url": "https://apnews.com/article/31f06da8fbbb543007301cf1b18bf8d1"
+          },
+          {
+            "label": "Reuters, Russian response, December 28",
+            "url": "https://www.reuters.com/world/americas/kremlin-calls-us-strike-cuba-an-unprovoked-act-aggression-that-may-hurt-us-2026-12-28/"
+          },
+          {
+            "label": "China Foreign Ministry, December 28",
+            "url": "https://www.fmprc.gov.cn/eng./xw/fyrbt/202612/t20261228_12087549.html"
+          }
+        ]
+      },
+      {
+        "name": "Russia–Ukraine / NATO",
+        "direction": "Mixed",
+        "summary": "Renewed attacks and earlier spillover elevate concern. Finland–Russia crisis contact and planned holiday pauses offer counterevidence.",
+        "sources": [
+          {
+            "label": "Finnish presidency, December 28",
+            "url": "https://www.presidentti.fi/en/president-stubb-in-telephone-conversation-with-president-putin/"
+          },
+          {
+            "label": "Reuters, December 28",
+            "url": "https://www.reuters.com/business/aerospace-defense/presidents-finland-ukraine-discuss-russian-cruise-missile-incident-2026-12-28/"
+          },
+          {
+            "label": "AP, December 28",
+            "url": "https://apnews.com/article/3b830643ac825f3c5fafdb6bae79fd01"
+          },
+          {
+            "label": "Reuters, December 28",
+            "url": "https://www.reuters.com/world/europe/zelenskiy-says-russia-gearing-up-new-mass-attacks-infrastructure-2026-12-28/"
+          }
+        ]
+      },
+      {
+        "name": "Iran / Persian Gulf",
+        "direction": "Worsening",
+        "summary": "Iran placed conditions on negotiations with the U.S.; maritime attribution and intent remain uncertain.",
+        "sources": [
+          {
+            "label": "Reuters, December 28",
+            "url": "https://www.reuters.com/world/middle-east/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended-2026-12-28/"
+          },
+          {
+            "label": "AP, December 28",
+            "url": "https://apnews.com/article/3e732799de30514f3e64668d156ed648"
+          }
+        ]
+      },
+      {
+        "name": "Taiwan Strait",
+        "direction": "No material change",
+        "summary": "Reported naval and aerial activity does not establish a material strategic posture change.",
+        "sources": [
+          {
+            "label": "Taiwan MND, December 28",
+            "url": "https://www.mnd.gov.tw/en/News/PLAAct/88581"
+          },
+          {
+            "label": "Taiwan MND",
+            "url": "https://www.mnd.gov.tw/en/Publication/88952"
+          }
+        ]
+      },
+      {
+        "name": "Multilateral diplomacy",
+        "direction": "Mixed",
+        "summary": "The request for an emergency Security Council meeting shows both diplomatic conflict and use of a multilateral crisis channel.",
+        "sources": [
+          {
+            "label": "Reuters, December 28",
+            "url": "https://www.reuters.com/world/americas/cuba-calls-emergency-meeting-un-security-council-after-us-strikes-2026-12-28/"
+          },
+          {
+            "label": "Security Council Report, December 28",
+            "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php"
+          }
+        ]
+      },
+      {
+        "name": "Korean Peninsula / South Asia",
+        "direction": "Evidence gap",
+        "summary": "Insufficient fresh corroboration. Missing evidence is neutral for scoring, not a finding of stability.",
+        "sources": [
+          {
+            "label": "DW, December 24",
+            "url": "https://amp.dw.com/en/india-and-pakistan-close-2026-with-old-rows-new-accusations/a-80292177"
+          }
+        ]
+      }
+    ],
+    "watch": [
+      "Cuba retaliation and Russian/Chinese military response",
+      "Finnish investigation and allied decisions",
+      "Ukraine holiday-truce compliance",
+      "Iran talks and maritime security",
+      "Taiwan, Korean and South Asian posture changes",
+      "verified nuclear readiness changes"
+    ]
+  },
+  "methodology": {
+    "overview": "0 = extreme relative escalation risk; 5 = reference anchor; 10 = strongest relative stability. Falling score means increasing risk. This is a subjective evidence-weighted stability index, not a statistical probability. 5.00 does not mean 50%; 0 and 10 do not imply certainty or impossibility. Two decimals are bookkeeping precision.",
+    "definition": "Define world war as sustained direct armed conflict among multiple major powers across more than one theater, or a connected alliance-driven conflict of comparable global scope. Working horizon: next 12 months, with near-term escalation indicators and longer-term structural context. Regional wars, proxy conflicts, rhetoric and isolated incidents are indicators, not world war by themselves.",
+    "formula": "Weekly scoring: rate incremental evidence in each dimension −2 (materially worse), −1 (modestly worse), 0 (mixed/no verified change), +1 (modestly better), +2 (materially better). Multiply each rating by its weight and 0.25; sum contributions, add to prior published score, clamp to [0,10], round to two decimals using decimal half-up rounding. Report raw delta and displayed delta; ordinary weekly moves are bounded at ±0.50. Score only changes since the previous scored cutoff, not repeated coverage; attribute correlated developments primarily to one dimension. Missing evidence is neutral, not reassuring. Do not force changes. Any extraordinary methodology revision must be explicitly dated and explained.",
+    "confidence": "High: multiple independent credible sources and direct evidence; moderate: credible but incomplete/mixed evidence or uncertain implications; low: limited corroboration, major coverage gaps or disputed reports. Assign confidence to evidence and direction of adjustment, not probability of world war. Identify missing or contradictory evidence and explain why it does or does not change the score.",
+    "provenance": "Five historical weekly scores were recovered from prior reports. Several original full reviews and dated source URLs remain unavailable. Legacy scoring methods differ from the formal six-weight model used for later observations. The December 27 and 28 scores are provisional. No missing dates or scores have been invented. Some source links were independently corroborated during recovery rather than recovered from original reports."
+  }
+}
