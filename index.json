@@ -303,5 +303,100 @@
     "formula": "Weekly scoring: rate incremental evidence in each dimension −2 (materially worse), −1 (modestly worse), 0 (mixed/no verified change), +1 (modestly better), +2 (materially better). Multiply each rating by its weight and 0.25; sum contributions, add to prior published score, clamp to [0,10], round to two decimals using decimal half-up rounding. Report raw delta and displayed delta; ordinary weekly moves are bounded at ±0.50. Score only changes since the previous scored cutoff, not repeated coverage; attribute correlated developments primarily to one dimension. Missing evidence is neutral, not reassuring. Do not force changes. Any extraordinary methodology revision must be explicitly dated and explained.",
     "confidence": "High: multiple independent credible sources and direct evidence; moderate: credible but incomplete/mixed evidence or uncertain implications; low: limited corroboration, major coverage gaps or disputed reports. Assign confidence to evidence and direction of adjustment, not probability of world war. Identify missing or contradictory evidence and explain why it does or does not change the score.",
     "provenance": "Five historical weekly scores were recovered from prior reports. Several original full reviews and dated source URLs remain unavailable. Legacy scoring methods differ from the formal six-weight model used for later observations. The December 27 and 28 scores are provisional. No missing dates or scores have been invented. Some source links were independently corroborated during recovery rather than recovered from original reports."
-  }
+  },
+  "dailyLog": [
+    {
+      "date": "2027-01-01",
+      "direction": "Mixed; increased concern over Iran",
+      "confidence": "Moderate-low",
+      "summary": "The UK's precautionary withdrawal of diplomatic staff from Iran increases near-term security concern, while limited Ukraine ceasefire compliance, diplomatic engagement and routine India–Pakistan nuclear-safety communication provide counterevidence. No daily score change.",
+      "details": "Assessment: mixed; flag Middle East escalation risk for the weekly review. The saved index remains 3.80/10 (December 28; lower means greater relative risk). No daily rescore. The following is a catch-up watch of newly reported December 29–January 1 developments since the last scored cutoff; it is not a reconstruction of missing daily reports.\n\nRussia–Ukraine/NATO — mixed. January 1 reporting describes mutual allegations of New Year truce violations, which neither news organization independently verified in full. US European Command reported a pause in major long-range strikes; another short holiday truce is planned and a prisoner exchange occurred December 31. These are meaningful but limited diplomatic counterweights, not a durable settlement. Reuters, January 1; AP, January 1; Reuters, December 31.\n\nMiddle East/Persian Gulf — worsening near-term warning, mixed diplomacy. On January 1 the UK confirmed a precautionary temporary withdrawal of staff from Iran, with the embassy working remotely. This corroborates worsening security concerns, not a forecast of a strike. On December 31 Trump indicated no imminent action, while Iran proposed regional diplomacy but maintained a confrontational stance; blockade, shipping insecurity and oil-price pressure persist. The contemplated new military action is not confirmed as having occurred. UK FCDO, January 1; Reuters, January 1; Reuters, December 31.\n\nTaiwan Strait/South and East China Seas — mixed structural pressure. Xi's December 31 remarks emphasized peaceful ties while retaining reunification; Lai's January 1 local-time address urged peace and preservation of the status quo while advocating stronger defense. Taiwan's January 1 local-time military report covers December 31–January 1 local time and does not establish a new major-power clash. The Pentagon's report released December 29, covering 2025, points to longer-term capability buildup rather than a newly verified mobilization. China's December 30 Scarborough patrols and the reported record annual Chinese coast guard presence near disputed Japanese-administered islands sustain friction, but no new direct clash was independently established. EU January 1 statement opposed changing the Taiwan Strait status quo through force. Reuters, December 31; AP, January 1; Taiwan MND, January 1; AP, December 30; Reuters, December 30; Anadolu citing Kyodo/Japan Coast Guard, December 31; Reuters, January 1.\n\nKorean Peninsula — watch, no confirmed new readiness shift. January 1 Yonhap reporting on KCNA attributed a claimed military technology improvement to Kim's December 30 visit, referring to a December 16 test; the claim is not independently corroborated and the test occurred before the last scored cutoff. Yonhap, January 1.\n\nSouth Asia — modest diplomatic counterevidence. India and Pakistan exchanged nuclear-facility lists January 1 under their longstanding non-attack agreement, alongside prisoner information. This is routine continuity of a confidence-building channel, not evidence of new disarmament. No verified material India–China border change found in this scan. Pakistan Foreign Ministry, January 1; Dawn, January 1.\n\nOther theaters/cross-theater links — watch alliance cohesion. The December 29 emergency UN meeting over Cuba confirmed diplomatic confrontation; Britain and France withheld support for the U.S. action. This is new diplomatic follow-through, not a second count of the December 28 strike. No verified Russian or Chinese intervention in Cuba. AP, December 29; Reuters, December 29.\n\nSix-dimension watch (qualitative, unscored): direct major-power confrontation — no verified new sustained direct clash; alliances/spillover — Iran and Cuba-related concerns; military posture/nuclear — historical capability report and uncorroborated Korean claim, no verified new strategic/nuclear readiness shift; diplomacy — mixed Ukraine and Iran developments, routine India–Pakistan communication; economic/domestic — continuing Persian Gulf shipping, oil and sanctions pressure; structural/historical — persistent Asian maritime friction and cross-theater tensions, no established connected global war. Avoid double-counting these related developments.\n\nPolymarket (read-only; January 1 Pacific observation date; exact quote timestamp unavailable). Taiwan invasion by December 31, 2027: retrieved snapshots displayed about 8–9% YES and approximately $6.5–6.6M lifetime volume; exact rules, quote time and contract-specific recent volume/liquidity/spread not confirmed. Russia–Ukraine ceasefire by December 31, 2027: rules require a mutual general cessation taking effect by the deadline and lasting at least 10 calendar days; a snapshot showed 35% YES, about $409K contract lifetime volume, indicative YES ask 35¢/NO ask 66¢ (implied 34¢ YES bid; ~1¢ spread, freshness not verified). Recent volume and contract liquidity not verified. US–Iran effective ceasefire through January 8: rules concern absence of specified U.S. military action, not bilateral peace; the retrieved page did not clearly show the January 8 contract-specific quote (December 31 data appeared instead). No comparable prior snapshots or percentage-point movement verified for any contract. Because resolution detail, timestamps, liquidity or contract-specific data were incomplete, no market meets all quality criteria; no market observation is used to change the score. These narrow events are not measures of global-war probability.\n\nConfidence: moderate-low. Strong confirmation of UK withdrawal, mutually alleged truce violations and continued diplomatic channels. Uncertain military intent, incomplete real-time coverage of strategic/nuclear readiness and China–India border, market quote quality, and gaps in prior daily records. Watch for actual renewed military action, verified NATO or other major-power involvement, Ukraine's next ceasefire, the proposed Iran regional talks, and shipping/energy disruption. Retain December 28 as last scored cutoff; use only incremental evidence at the next weekly review.",
+      "sources": [
+        {
+          "label": "Reuters, January 1",
+          "url": "https://www.reuters.com/world/europe/russia-kills-six-violation-ceasefire-ukraine-says-2027-01-01/"
+        },
+        {
+          "label": "AP, January 1",
+          "url": "https://apnews.com/article/fb1f9355495cc735fd996a8810320e53"
+        },
+        {
+          "label": "Reuters, December 31",
+          "url": "https://www.internazionale.it/ultime-notizie-reuters/2027/01/01/russia-accuses-ukraine-of-violating-new-year-truce-as-700-pows-are-exchanged"
+        },
+        {
+          "label": "UK FCDO, January 1",
+          "url": "https://www.gov.uk/foreign-travel-advice/iran"
+        },
+        {
+          "label": "Reuters, January 1",
+          "url": "https://www.reuters.com/world/europe/burnham-holds-iran-meeting-uk-government-evacuates-diplomats-bloomberg-news-2027-01-01/"
+        },
+        {
+          "label": "Reuters, December 31",
+          "url": "https://www.reuters.com/world/middle-east/iran-says-new-us-attack-would-threaten-whole-region-2026-12-31/"
+        },
+        {
+          "label": "Reuters, December 31",
+          "url": "https://www.reuters.com/world/china/trumps-taiwan-comments-become-backdrop-annual-speech-by-chinas-xi-2026-12-31/"
+        },
+        {
+          "label": "AP, January 1",
+          "url": "https://apnews.com/article/fa20009cd3acf4046fdb10996effae67"
+        },
+        {
+          "label": "Taiwan MND, January 1",
+          "url": "https://air.mnd.gov.tw/EN/News/News_Detail.aspx?CID=214&ID=59514"
+        },
+        {
+          "label": "AP, December 30",
+          "url": "https://apnews.com/article/28b02624fff6da232ee2d16468519cfe"
+        },
+        {
+          "label": "Reuters, December 30",
+          "url": "https://www.reuters.com/world/china/china-holds-naval-air-patrols-around-disputed-scarborough-shoal-2026-12-30/"
+        },
+        {
+          "label": "Anadolu citing Kyodo/Japan Coast Guard, December 31",
+          "url": "https://m.aa.com.tr/en/asia-pacific/chinese-coast-guard-presence-near-disputed-islands-hits-annual-record-in-2026/4176381"
+        },
+        {
+          "label": "Reuters, January 1",
+          "url": "https://www.reuters.com/world/china/eu-opposes-any-unilateral-change-across-taiwan-strait-spokesperson-says-2027-01-01/"
+        },
+        {
+          "label": "Yonhap, January 1",
+          "url": "https://m-en.yna.co.kr/view/AEN20270101001751315?section=nk%2Fnk"
+        },
+        {
+          "label": "Pakistan Foreign Ministry, January 1",
+          "url": "https://www.mofa.gov.pk/press-releases/annual-exchange-of-lists-of-nuclear-installations-and-facilities-between-pakistan-and-india-5"
+        },
+        {
+          "label": "Dawn, January 1",
+          "url": "https://www.dawn.com/news/2055213/pakistan-india-exchange-lists-of-prisoners-nuclear-facilities-fo"
+        },
+        {
+          "label": "AP, December 29",
+          "url": "https://apnews.com/article/6abbc8ff56392875063e3f21aeb073dd"
+        },
+        {
+          "label": "Reuters, December 29",
+          "url": "https://www.investing.com/news/world-news/un-chief-calls-for-restraint-at-security-council-meeting-on-cuba-strikes-5106204"
+        },
+        {
+          "label": "Taiwan invasion by December 31, 2027",
+          "url": "https://polymarket.com/event/will-china-invade-taiwan-by-december-31-2027"
+        },
+        {
+          "label": "Russia–Ukraine ceasefire by December 31, 2027",
+          "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by?marketSlug=russia-x-ukraine-ceasefire-by-december-31-2027"
+        },
+        {
+          "label": "US–Iran effective ceasefire through January 8",
+          "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130/us-x-iran-effective-ceasefire-continues-through-january-8-2027-20261130"
+        }
+      ]
+    }
+  ]
 }
