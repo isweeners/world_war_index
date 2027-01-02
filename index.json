@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-28",
+  "asOf": "2027-01-01",
   "timezone": "America/Los_Angeles",
   "horizon": "Next 12 months",
   "observations": [
@@ -135,166 +135,374 @@
           "url": "https://www.mnd.gov.tw/en/Publication/88952"
         }
       ]
+    },
+    {
+      "date": "2027-01-01",
+      "score": 3.63,
+      "change": -0.17,
+      "confidence": "Moderate",
+      "status": "New · provisional",
+      "summary": "Risk rises as renewed U.S.–Israeli military action against Iran and retaliatory regional attacks increase the danger of wider involvement; newly announced North Korean nuclear readiness plans and oil-market stress add concern. Limited Ukraine truce restraint and ongoing diplomatic channels are counterevidence. No direct major-power war is verified.",
+      "details": "Manual early weekly review, December 29, 2026 through January 1, 2027 Pacific date, using newly reported evidence since the December 28 scored cutoff. January 2 local/UTC reports included only when available on January 1 Pacific time. Prior stored stability 3.80; raw stability delta −0.1750; 3.80 − 0.1750 = 3.625, half-up rounded to 3.63; displayed stability change −0.17. Dashboard risk 6.20 → 6.37 (+0.17 displayed; +0.1750 raw), +1.37 from the November 21 reference 5.00. The weights and original stability-scale history are unchanged. Earlier daily watch was unscored; assess its newly reported events only once. The renewed Iran campaign occurred after the daily-watch assessment and supersedes its earlier uncertainty.\n\nDirect major-power confrontation (25%): rating 0; stability contribution 0.0000. No verified new sustained direct fighting between major powers. U.S.–Iran conflict is major regional escalation involving a major power, but the evidence does not establish U.S.–China or U.S.–Russia fighting or a connected global alliance war.\n\nAlliances and spillover (20%): rating -2; stability contribution -0.1000. Material worsening: confirmed resumption of major U.S.–Israeli operations against Iran, reported retaliatory attacks in several regional states and Saudi Arabia's reserved response right. December 29 UK/French dissent over Cuba is additional evidence of alliance strains, not a repeat deduction for the December 28 strike.\n\nMilitary posture and nuclear risk (20%): rating -1; stability contribution -0.0500. Modest worsening: newly announced January North Korean strategic alert plans and nuclear expansion commitment; no independently confirmed readiness implementation or nuclear use. The IAEA's request for safety information is a separate monitoring concern; no second deduction for Iran hostilities. China's annual report concerns earlier activity.\n\nDiplomacy and crisis management (15%): rating 0; stability contribution 0.0000. Mixed: Iran outreach overtaken by resumed conflict and talks weakened, offset in part by Ukraine prisoner exchanges and limited truce restraint, further planned contacts and routine India–Pakistan communication; the mixed record warrants no additional deduction.\n\nEconomic and domestic pressures (10%): rating -1; stability contribution -0.0250. Modest worsening: documented December 31 oil-price jump and independent market evidence of increased risk premia. Already existing blockade/shipping pressures are not re-scored; no unverified forecast of renewed supply loss is treated as realized.\n\nStructural escalation dynamics (10%): rating 0; stability contribution 0.0000. Longer-term Taiwan capabilities, maritime disputes and multi-theater concern persist; newly published historical capability assessment does not establish a new mobilization. No separately verified structural threshold crossing independent of the spillover/posture evidence.\n\nIran / Persian Gulf — Worsening: After a months-long period of reduced military operations, the United States and Israel resumed major attacks against Iran on January 1 Pacific time. Reuters and AP corroborate renewed fighting and Iranian retaliation; regional governments reported attacks, and Saudi Arabia reserved its right to respond. UK diplomatic withdrawal earlier in the day was a warning rather than a separate deduction. Independent confirmation of the full scale and consequences is incomplete. This materially increases alliance and regional spillover risk; it is not evidence of direct U.S.–Russia or U.S.–China warfare.\n\nKorean Peninsula / nuclear readiness — Worsening: On December 29, Kim Jong Un announced plans for two North Korean strategic units to enter alert duty in January and reiterated his commitment to expanding nuclear capabilities. AP and Reuters report the same state-media announcement; implementation is not independently confirmed, and Kim also left a conditional diplomatic opening with Washington. Separately, on January 1 Pacific time the IAEA sought nuclear safety information after an Iranian report of a strike at a nuclear facility; the reported absence of elevated off-site radiation is not yet independently confirmed. No nuclear weapon use is established. The new North Korean announcement, not a second count of Iran's attacks, is the principal posture deduction.\n\nRussia–Ukraine / NATO — Mixed: A late-December prisoner exchange and temporary New Year pause followed renewed attacks on Ukraine. On January 1, both parties alleged extensive truce violations; U.S. European Command nevertheless reported no major long-range strikes during the pause. Another holiday ceasefire and prospective talks remain possible, not achieved settlements. No verified new sustained direct NATO–Russia fighting was established in the scan.\n\nCuba / transatlantic relations — Worsening: December 29 emergency UN proceedings revealed a public divergence between the U.S. and its British and French NATO allies over the December 28 action. The UK called for diplomacy and opposed the strikes. The new diplomatic fracture is relevant to alliance cohesion; the original Cuba strike is already scored and is not counted again. No verified Russian or Chinese military intervention was identified.\n\nTaiwan Strait / South and East China Seas — Mixed: The Pentagon's annual assessment released December 29 reported capability growth during 2025, not an independently verified current mobilization. China's December 30 Scarborough patrols and Japan-related maritime friction remain risks; no distinct new major-power clash was established. Xi reiterated reunification on December 31, Lai called for peace and the status quo on January 1 local time, and the EU opposed forcible changes. Recent U.S. remarks on Taiwan create uncertainty but do not by themselves verify a formal policy change.\n\nSouth Asia — Modest counterevidence: Pakistan's Foreign Ministry and India's public broadcaster confirmed the annual January 1 nuclear-installations list exchange and continuation of the bilateral non-attack agreement. This is routine confidence-building, not a new settlement. No independently verified material new India–China border change was identified; coverage remains incomplete.\n\nDiplomacy / crisis management — Mixed: Iran's proposed regional diplomatic outreach and U.S. December 31 statements indicating no imminent action were overtaken by renewed hostilities; Reuters reported Washington's reduced interest in further talks. This contrasts with limited but tangible Ukraine prisoner exchanges and long-range-strike restraint, ongoing crisis channels, and the routine India–Pakistan exchange. Net incremental diplomatic rating is neutral, not a finding that diplomacy is effective everywhere.\n\nEnergy / economic pressures — Worsening: Reuters reported an approximately 5% intraday oil-price rise December 31 on renewed Iran-war concerns, adding a separately observed market stress indicator rather than counting the military attack again. Existing blockade and shipping disruption were previously scored; no post-strike market-opening price change or realized new sustained supply loss is claimed. Greater Gulf energy and shipping risks and domestic political constraints are prospective watch items.\n\nPolymarket (supplemental, unscored) — Insufficient quality / some corroborative sentiment: Public web snapshots retrieved January 1 Pacific, around 23:31 PST; exact underlying quote timestamps unavailable. Russia–Ukraine ceasefire by December 31, 2027: YES requires a general mutually agreed suspension entering effect by deadline (EET) and lasting at least ten calendar days. Snapshot 38% YES, indicative YES ask 38¢/NO ask 63¢ (implied YES bid 37¢, 1¢ spread, midpoint 37.5%), ~$416K lifetime contract volume; authoritative live bid/ask timestamp, depth, recent volume, liquidity and comparable prior timestamp unverified. Prior daily report displayed 35% but comparability is unverified, so no claimed percentage-point change. China invasion of Taiwan by December 31, 2027: snapshots 8–9% YES and ~$6.5–6.6M lifetime volume; exact rules, depth, recent volume, spread and quote timestamps not verified. US–Iran effective ceasefire through January 8, 2027: separate contract launched December 31 requires no qualifying U.S. direct military action from Jan 1 Iran time through Jan 8 Iran time; page now lists No and ~$37K lifetime volume, indicating it is no longer an active forward-looking signal. Earlier daily report referenced a different vintage, so do not compare prices. Public Gamma API requests were inaccessible via the research tool. None of these contracts satisfy full quote freshness/liquidity/rules criteria for an actionable risk-index input; no numerical adjustment. Narrow event prices are not world-war probabilities.\n\nConfidence: Moderate: independent reporting confirms renewed Iranian theater hostilities and regional responses, but evolving damage, retaliation scope, nuclear readiness implementation and allied intentions remain uncertain. Earlier recovered scores are still provisional; the index is not a calibrated probability.\n\nWatch: Further Iranian retaliation and actual participation by additional states, with independently confirmed outcomes; Any direct military involvement by China or Russia, and NATO cohesion or crisis contacts; IAEA safety/access updates and independently verified North Korean strategic alert changes; Ukraine next holiday ceasefire, prisoner exchanges and confirmed follow-on negotiations; Actual Gulf oil/shipping flows, insurance costs and first market session after renewed hostilities; Taiwan and South/East China Sea verified posture changes; India–China and India–Pakistan developments.",
+      "sources": [
+        {
+          "label": "Reuters, January 1, renewed Iran conflict and talks",
+          "url": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/"
+        },
+        {
+          "label": "AP, January 1 UTC",
+          "url": "https://apnews.com/article/3a8d6e7932bd765ac519cd7775c17223"
+        },
+        {
+          "label": "Reuters, January 2 local / January 1 Pacific, Saudi response",
+          "url": "https://www.reuters.com/world/middle-east/saudi-arabia-says-it-intercepts-five-missiles-launched-iran-reserves-right-2027-01-02/"
+        },
+        {
+          "label": "Reuters, January 1, UK withdrawal",
+          "url": "https://www.reuters.com/world/europe/burnham-holds-iran-meeting-uk-government-evacuates-diplomats-bloomberg-news-2027-01-01/"
+        },
+        {
+          "label": "AP, December 29 UTC",
+          "url": "https://apnews.com/article/a9685f15332f37317ac92d8c564b2bd1"
+        },
+        {
+          "label": "Reuters, December 29 UTC",
+          "url": "https://www.reuters.com/world/asia-pacific/north-koreas-kim-says-he-has-good-feelings-towards-trump-state-media-reports-2026-12-29/"
+        },
+        {
+          "label": "Reuters, January 2 UTC / January 1 Pacific, IAEA",
+          "url": "https://www.reuters.com/world/middle-east/un-watchdog-iaea-seeks-nuclear-safety-information-iran-2027-01-02/"
+        },
+        {
+          "label": "IAEA incident reporting portal, January 2 Iran local time",
+          "url": "https://www-news.iaea.org/ErfView.aspx?mId=fc647500-5466-4c6b-8ce3-34982566a26e"
+        },
+        {
+          "label": "Reuters, December 29–31",
+          "url": "https://www.reuters.com/world/russian-air-attack-strikes-buildings-kyiv-mayor-says-2026-12-29/"
+        },
+        {
+          "label": "AP, December 31",
+          "url": "https://apnews.com/article/bd174b4676c52a669054ea42af13f14a"
+        },
+        {
+          "label": "Reuters, January 1, Ukraine",
+          "url": "https://www.reuters.com/world/europe/russia-kills-six-violation-ceasefire-ukraine-says-2027-01-01/"
+        },
+        {
+          "label": "AP, January 1",
+          "url": "https://apnews.com/article/fb1f9355495cc735fd996a8810320e53"
+        },
+        {
+          "label": "UK FCDO, December 29",
+          "url": "https://www.gov.uk/government/speeches/the-united-kingdom-is-concerned-by-developments-in-cuba-uk-statement-at-the-un-security-council"
+        },
+        {
+          "label": "Reuters, December 29",
+          "url": "https://www.reuters.com/world/americas/france-uk-make-rare-break-with-nato-ally-us-over-cuba-strikes-un-2026-12-29/"
+        },
+        {
+          "label": "AP, December 30, China Military Power Report",
+          "url": "https://apnews.com/article/28b02624fff6da232ee2d16468519cfe"
+        },
+        {
+          "label": "Reuters, December 29, Taiwan policy concerns",
+          "url": "https://www.reuters.com/world/china/trumps-taiwan-remarks-raise-concerns-over-us-policy-shift-2026-12-29/"
+        },
+        {
+          "label": "Reuters, December 30, Scarborough",
+          "url": "https://www.reuters.com/world/china/china-holds-naval-air-patrols-around-disputed-scarborough-shoal-2026-12-30/"
+        },
+        {
+          "label": "Anadolu, December 31, citing Kyodo and Japan Coast Guard",
+          "url": "https://m.aa.com.tr/en/asia-pacific/chinese-coast-guard-presence-near-disputed-islands-hits-annual-record-in-2026/4176381"
+        },
+        {
+          "label": "AP, January 1 local",
+          "url": "https://apnews.com/article/fa20009cd3acf4046fdb10996effae67"
+        },
+        {
+          "label": "Reuters, January 1, EU",
+          "url": "https://www.reuters.com/world/china/eu-opposes-any-unilateral-change-across-taiwan-strait-spokesperson-says-2027-01-01/"
+        },
+        {
+          "label": "Pakistan Foreign Ministry, January 1",
+          "url": "https://www.mofa.gov.pk/press-releases/annual-exchange-of-lists-of-nuclear-installations-and-facilities-between-pakistan-and-india-5"
+        },
+        {
+          "label": "India public broadcaster, January 1",
+          "url": "https://newsonair.gov.in/india-and-pakistan-exchange-nuclear-installations-lists-through-diplomatic-channels/"
+        },
+        {
+          "label": "Reuters, December 31, Iran outreach",
+          "url": "https://www.reuters.com/world/middle-east/iran-says-new-us-attack-would-threaten-whole-region-2026-12-31/"
+        },
+        {
+          "label": "Reuters via Euronext, December 31, oil",
+          "url": "https://live.euronext.com/en/financial-news/oil-prices-5-after-report-us-weighing-new-iran-strikes"
+        },
+        {
+          "label": "Reuters, January 2 UTC / January 1 Pacific, energy outlook",
+          "url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/"
+        },
+        {
+          "label": "Polymarket, Russia–Ukraine ceasefire by December 31, 2027",
+          "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by?marketSlug=russia-x-ukraine-ceasefire-by-december-31-2027"
+        },
+        {
+          "label": "Polymarket, China invasion of Taiwan by December 31, 2027",
+          "url": "https://polymarket.com/event/will-china-invade-taiwan-by-december-31-2027"
+        },
+        {
+          "label": "Polymarket, US–Iran effective ceasefire through January 8, 2027",
+          "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261231?marketSlug=us-x-iran-effective-ceasefire-continues-through-january-8-2027-20261231"
+        }
+      ]
     }
   ],
   "assessment": {
-    "date": "2026-12-28",
-    "priorScore": 3.89,
-    "rawDelta": -0.0875,
+    "date": "2027-01-01",
+    "priorScore": 3.8,
+    "rawDelta": -0.175,
     "status": "Provisional",
-    "summary": "Escalation in the Caribbean, tensions over Iran and continued conflict in Ukraine outweighed counterevidence from direct Finland–Russia crisis communication. A same-day recheck did not warrant any additional deduction.",
-    "confidence": "Confidence: moderate-low. Strong corroboration of Cuba action and Finland crisis contact; uncertain intent, future countermeasures, Iran maritime attribution and incomplete Asian/nuclear coverage. The index is a subjective bookkeeping measure, not a percentage or forecast certainty.",
+    "summary": "Risk rises as renewed U.S.–Israeli military action against Iran and retaliatory regional attacks increase the danger of wider involvement; newly announced North Korean nuclear readiness plans and oil-market stress add concern. Limited Ukraine truce restraint and ongoing diplomatic channels are counterevidence. No direct major-power war is verified.",
+    "confidence": "Moderate: independent reporting confirms renewed Iranian theater hostilities and regional responses, but evolving damage, retaliation scope, nuclear readiness implementation and allied intentions remain uncertain. Earlier recovered scores are still provisional; the index is not a calibrated probability.",
     "dimensions": [
       {
         "name": "Direct major-power confrontation",
         "weight": 25,
         "rating": 0,
         "contribution": 0,
-        "rationale": "No verified new direct sustained fighting between major powers. U.S.–Cuba is not itself such a confrontation."
+        "rationale": "No verified new sustained direct fighting between major powers. U.S.–Iran conflict is major regional escalation involving a major power, but the evidence does not establish U.S.–China or U.S.–Russia fighting or a connected global alliance war."
       },
       {
         "name": "Alliances and spillover",
         "weight": 20,
-        "rating": -1,
-        "contribution": -0.05,
-        "rationale": "U.S. action against Cuba adds a theater of tension with Beijing and Moscow; military intervention by either is not established."
+        "rating": -2,
+        "contribution": -0.1,
+        "rationale": "Material worsening: confirmed resumption of major U.S.–Israeli operations against Iran, reported retaliatory attacks in several regional states and Saudi Arabia's reserved response right. December 29 UK/French dissent over Cuba is additional evidence of alliance strains, not a repeat deduction for the December 28 strike."
       },
       {
         "name": "Military posture and nuclear risk",
         "weight": 20,
-        "rating": 0,
-        "contribution": 0,
-        "rationale": "No verified material change in major-power or nuclear readiness in the interval; Taiwan observations alone are not escalation."
+        "rating": -1,
+        "contribution": -0.05,
+        "rationale": "Modest worsening: newly announced January North Korean strategic alert plans and nuclear expansion commitment; no independently confirmed readiness implementation or nuclear use. The IAEA's request for safety information is a separate monitoring concern; no second deduction for Iran hostilities. China's annual report concerns earlier activity."
       },
       {
         "name": "Diplomacy and crisis management",
         "weight": 15,
-        "rating": -1,
-        "contribution": -0.0375,
-        "rationale": "Iran's public conditions for talks and renewed Ukrainian attacks weaken near-term prospects; direct Finland–Russia contact and planned truces partially offset this."
+        "rating": 0,
+        "contribution": 0,
+        "rationale": "Mixed: Iran outreach overtaken by resumed conflict and talks weakened, offset in part by Ukraine prisoner exchanges and limited truce restraint, further planned contacts and routine India–Pakistan communication; the mixed record warrants no additional deduction."
       },
       {
         "name": "Economic and domestic pressures",
         "weight": 10,
-        "rating": 0,
-        "contribution": 0,
-        "rationale": "Existing blockade/shipping pressures remain serious but no separately verified material change is scored."
+        "rating": -1,
+        "contribution": -0.025,
+        "rationale": "Modest worsening: documented December 31 oil-price jump and independent market evidence of increased risk premia. Already existing blockade/shipping pressures are not re-scored; no unverified forecast of renewed supply loss is treated as realized."
       },
       {
         "name": "Structural escalation dynamics",
         "weight": 10,
         "rating": 0,
         "contribution": 0,
-        "rationale": "Cross-theater concern is already reflected in spillover; no additional independent structural evidence."
+        "rationale": "Longer-term Taiwan capabilities, maritime disputes and multi-theater concern persist; newly published historical capability assessment does not establish a new mobilization. No separately verified structural threshold crossing independent of the spillover/posture evidence."
       }
     ],
     "developments": [
       {
-        "name": "Caribbean",
+        "name": "Iran / Persian Gulf",
         "direction": "Worsening",
-        "summary": "U.S. strikes in Cuba and the rupture of diplomatic ties increased friction with China and Russia; military intervention by either has not been established.",
+        "summary": "After a months-long period of reduced military operations, the United States and Israel resumed major attacks against Iran on January 1 Pacific time. Reuters and AP corroborate renewed fighting and Iranian retaliation; regional governments reported attacks, and Saudi Arabia reserved its right to respond. UK diplomatic withdrawal earlier in the day was a warning rather than a separate deduction. Independent confirmation of the full scale and consequences is incomplete. This materially increases alliance and regional spillover risk; it is not evidence of direct U.S.–Russia or U.S.–China warfare.",
         "sources": [
           {
-            "label": "AP, December 28",
-            "url": "https://apnews.com/article/31f06da8fbbb543007301cf1b18bf8d1"
+            "label": "Reuters, January 1 UTC",
+            "url": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/"
           },
           {
-            "label": "Reuters, Russian response, December 28",
-            "url": "https://www.reuters.com/world/americas/kremlin-calls-us-strike-cuba-an-unprovoked-act-aggression-that-may-hurt-us-2026-12-28/"
+            "label": "AP, January 1 UTC",
+            "url": "https://apnews.com/article/3a8d6e7932bd765ac519cd7775c17223"
           },
           {
-            "label": "China Foreign Ministry, December 28",
-            "url": "https://www.fmprc.gov.cn/eng./xw/fyrbt/202612/t20261228_12087549.html"
+            "label": "Reuters, January 2 local / January 1 Pacific, Saudi response",
+            "url": "https://www.reuters.com/world/middle-east/saudi-arabia-says-it-intercepts-five-missiles-launched-iran-reserves-right-2027-01-02/"
+          },
+          {
+            "label": "Reuters, January 1, UK withdrawal",
+            "url": "https://www.reuters.com/world/europe/burnham-holds-iran-meeting-uk-government-evacuates-diplomats-bloomberg-news-2027-01-01/"
+          }
+        ]
+      },
+      {
+        "name": "Korean Peninsula / nuclear readiness",
+        "direction": "Worsening",
+        "summary": "On December 29, Kim Jong Un announced plans for two North Korean strategic units to enter alert duty in January and reiterated his commitment to expanding nuclear capabilities. AP and Reuters report the same state-media announcement; implementation is not independently confirmed, and Kim also left a conditional diplomatic opening with Washington. Separately, on January 1 Pacific time the IAEA sought nuclear safety information after an Iranian report of a strike at a nuclear facility; the reported absence of elevated off-site radiation is not yet independently confirmed. No nuclear weapon use is established. The new North Korean announcement, not a second count of Iran's attacks, is the principal posture deduction.",
+        "sources": [
+          {
+            "label": "AP, December 29 UTC",
+            "url": "https://apnews.com/article/a9685f15332f37317ac92d8c564b2bd1"
+          },
+          {
+            "label": "Reuters, December 29 UTC",
+            "url": "https://www.reuters.com/world/asia-pacific/north-koreas-kim-says-he-has-good-feelings-towards-trump-state-media-reports-2026-12-29/"
+          },
+          {
+            "label": "Reuters, January 2 UTC / January 1 Pacific, IAEA",
+            "url": "https://www.reuters.com/world/middle-east/un-watchdog-iaea-seeks-nuclear-safety-information-iran-2027-01-02/"
+          },
+          {
+            "label": "IAEA incident reporting portal, January 2 Iran local time",
+            "url": "https://www-news.iaea.org/ErfView.aspx?mId=fc647500-5466-4c6b-8ce3-34982566a26e"
           }
         ]
       },
       {
         "name": "Russia–Ukraine / NATO",
         "direction": "Mixed",
-        "summary": "Renewed attacks and earlier spillover elevate concern. Finland–Russia crisis contact and planned holiday pauses offer counterevidence.",
+        "summary": "A late-December prisoner exchange and temporary New Year pause followed renewed attacks on Ukraine. On January 1, both parties alleged extensive truce violations; U.S. European Command nevertheless reported no major long-range strikes during the pause. Another holiday ceasefire and prospective talks remain possible, not achieved settlements. No verified new sustained direct NATO–Russia fighting was established in the scan.",
         "sources": [
           {
-            "label": "Finnish presidency, December 28",
-            "url": "https://www.presidentti.fi/en/president-stubb-in-telephone-conversation-with-president-putin/"
+            "label": "Reuters, December 29–31",
+            "url": "https://www.reuters.com/world/russian-air-attack-strikes-buildings-kyiv-mayor-says-2026-12-29/"
           },
           {
-            "label": "Reuters, December 28",
-            "url": "https://www.reuters.com/business/aerospace-defense/presidents-finland-ukraine-discuss-russian-cruise-missile-incident-2026-12-28/"
+            "label": "AP, December 31",
+            "url": "https://apnews.com/article/bd174b4676c52a669054ea42af13f14a"
           },
           {
-            "label": "AP, December 28",
-            "url": "https://apnews.com/article/3b830643ac825f3c5fafdb6bae79fd01"
+            "label": "Reuters, January 1",
+            "url": "https://www.reuters.com/world/europe/russia-kills-six-violation-ceasefire-ukraine-says-2027-01-01/"
           },
           {
-            "label": "Reuters, December 28",
-            "url": "https://www.reuters.com/world/europe/zelenskiy-says-russia-gearing-up-new-mass-attacks-infrastructure-2026-12-28/"
+            "label": "AP, January 1",
+            "url": "https://apnews.com/article/fb1f9355495cc735fd996a8810320e53"
           }
         ]
       },
       {
-        "name": "Iran / Persian Gulf",
+        "name": "Cuba / transatlantic relations",
         "direction": "Worsening",
-        "summary": "Iran placed conditions on negotiations with the U.S.; maritime attribution and intent remain uncertain.",
+        "summary": "December 29 emergency UN proceedings revealed a public divergence between the U.S. and its British and French NATO allies over the December 28 action. The UK called for diplomacy and opposed the strikes. The new diplomatic fracture is relevant to alliance cohesion; the original Cuba strike is already scored and is not counted again. No verified Russian or Chinese military intervention was identified.",
         "sources": [
           {
-            "label": "Reuters, December 28",
-            "url": "https://www.reuters.com/world/middle-east/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended-2026-12-28/"
+            "label": "UK FCDO, December 29",
+            "url": "https://www.gov.uk/government/speeches/the-united-kingdom-is-concerned-by-developments-in-cuba-uk-statement-at-the-un-security-council"
           },
           {
-            "label": "AP, December 28",
-            "url": "https://apnews.com/article/3e732799de30514f3e64668d156ed648"
+            "label": "Reuters, December 29",
+            "url": "https://www.reuters.com/world/americas/france-uk-make-rare-break-with-nato-ally-us-over-cuba-strikes-un-2026-12-29/"
           }
         ]
       },
       {
-        "name": "Taiwan Strait",
-        "direction": "No material change",
-        "summary": "Reported naval and aerial activity does not establish a material strategic posture change.",
-        "sources": [
-          {
-            "label": "Taiwan MND, December 28",
-            "url": "https://www.mnd.gov.tw/en/News/PLAAct/88581"
-          },
-          {
-            "label": "Taiwan MND",
-            "url": "https://www.mnd.gov.tw/en/Publication/88952"
-          }
-        ]
-      },
-      {
-        "name": "Multilateral diplomacy",
+        "name": "Taiwan Strait / South and East China Seas",
         "direction": "Mixed",
-        "summary": "The request for an emergency Security Council meeting shows both diplomatic conflict and use of a multilateral crisis channel.",
+        "summary": "The Pentagon's annual assessment released December 29 reported capability growth during 2025, not an independently verified current mobilization. China's December 30 Scarborough patrols and Japan-related maritime friction remain risks; no distinct new major-power clash was established. Xi reiterated reunification on December 31, Lai called for peace and the status quo on January 1 local time, and the EU opposed forcible changes. Recent U.S. remarks on Taiwan create uncertainty but do not by themselves verify a formal policy change.",
         "sources": [
           {
-            "label": "Reuters, December 28",
-            "url": "https://www.reuters.com/world/americas/cuba-calls-emergency-meeting-un-security-council-after-us-strikes-2026-12-28/"
+            "label": "AP, December 30, China Military Power Report",
+            "url": "https://apnews.com/article/28b02624fff6da232ee2d16468519cfe"
           },
           {
-            "label": "Security Council Report, December 28",
-            "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php"
+            "label": "Reuters, December 29, Taiwan policy concerns",
+            "url": "https://www.reuters.com/world/china/trumps-taiwan-remarks-raise-concerns-over-us-policy-shift-2026-12-29/"
+          },
+          {
+            "label": "Reuters, December 30, Scarborough",
+            "url": "https://www.reuters.com/world/china/china-holds-naval-air-patrols-around-disputed-scarborough-shoal-2026-12-30/"
+          },
+          {
+            "label": "Anadolu, December 31, citing Kyodo and Japan Coast Guard",
+            "url": "https://m.aa.com.tr/en/asia-pacific/chinese-coast-guard-presence-near-disputed-islands-hits-annual-record-in-2026/4176381"
+          },
+          {
+            "label": "AP, January 1 local",
+            "url": "https://apnews.com/article/fa20009cd3acf4046fdb10996effae67"
+          },
+          {
+            "label": "Reuters, January 1, EU",
+            "url": "https://www.reuters.com/world/china/eu-opposes-any-unilateral-change-across-taiwan-strait-spokesperson-says-2027-01-01/"
           }
         ]
       },
       {
-        "name": "Korean Peninsula / South Asia",
-        "direction": "Evidence gap",
-        "summary": "Insufficient fresh corroboration. Missing evidence is neutral for scoring, not a finding of stability.",
+        "name": "South Asia",
+        "direction": "Modest counterevidence",
+        "summary": "Pakistan's Foreign Ministry and India's public broadcaster confirmed the annual January 1 nuclear-installations list exchange and continuation of the bilateral non-attack agreement. This is routine confidence-building, not a new settlement. No independently verified material new India–China border change was identified; coverage remains incomplete.",
         "sources": [
           {
-            "label": "DW, December 24",
-            "url": "https://amp.dw.com/en/india-and-pakistan-close-2026-with-old-rows-new-accusations/a-80292177"
+            "label": "Pakistan Foreign Ministry, January 1",
+            "url": "https://www.mofa.gov.pk/press-releases/annual-exchange-of-lists-of-nuclear-installations-and-facilities-between-pakistan-and-india-5"
+          },
+          {
+            "label": "India public broadcaster, January 1",
+            "url": "https://newsonair.gov.in/india-and-pakistan-exchange-nuclear-installations-lists-through-diplomatic-channels/"
+          }
+        ]
+      },
+      {
+        "name": "Diplomacy / crisis management",
+        "direction": "Mixed",
+        "summary": "Iran's proposed regional diplomatic outreach and U.S. December 31 statements indicating no imminent action were overtaken by renewed hostilities; Reuters reported Washington's reduced interest in further talks. This contrasts with limited but tangible Ukraine prisoner exchanges and long-range-strike restraint, ongoing crisis channels, and the routine India–Pakistan exchange. Net incremental diplomatic rating is neutral, not a finding that diplomacy is effective everywhere.",
+        "sources": [
+          {
+            "label": "Reuters, December 31, Iran outreach",
+            "url": "https://www.reuters.com/world/middle-east/iran-says-new-us-attack-would-threaten-whole-region-2026-12-31/"
+          },
+          {
+            "label": "Reuters, January 1, renewed Iran conflict and talks",
+            "url": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/"
+          },
+          {
+            "label": "Reuters, January 1, Ukraine",
+            "url": "https://www.reuters.com/world/europe/russia-kills-six-violation-ceasefire-ukraine-says-2027-01-01/"
+          }
+        ]
+      },
+      {
+        "name": "Energy / economic pressures",
+        "direction": "Worsening",
+        "summary": "Reuters reported an approximately 5% intraday oil-price rise December 31 on renewed Iran-war concerns, adding a separately observed market stress indicator rather than counting the military attack again. Existing blockade and shipping disruption were previously scored; no post-strike market-opening price change or realized new sustained supply loss is claimed. Greater Gulf energy and shipping risks and domestic political constraints are prospective watch items.",
+        "sources": [
+          {
+            "label": "Reuters via Euronext, December 31, oil",
+            "url": "https://live.euronext.com/en/financial-news/oil-prices-5-after-report-us-weighing-new-iran-strikes"
+          },
+          {
+            "label": "Reuters, January 2 UTC / January 1 Pacific, energy outlook",
+            "url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/"
+          }
+        ]
+      },
+      {
+        "name": "Polymarket (supplemental, unscored)",
+        "direction": "Insufficient quality / some corroborative sentiment",
+        "summary": "Public web snapshots retrieved January 1 Pacific, around 23:31 PST; exact underlying quote timestamps unavailable. Russia–Ukraine ceasefire by December 31, 2027: YES requires a general mutually agreed suspension entering effect by deadline (EET) and lasting at least ten calendar days. Snapshot 38% YES, indicative YES ask 38¢/NO ask 63¢ (implied YES bid 37¢, 1¢ spread, midpoint 37.5%), ~$416K lifetime contract volume; authoritative live bid/ask timestamp, depth, recent volume, liquidity and comparable prior timestamp unverified. Prior daily report displayed 35% but comparability is unverified, so no claimed percentage-point change. China invasion of Taiwan by December 31, 2027: snapshots 8–9% YES and ~$6.5–6.6M lifetime volume; exact rules, depth, recent volume, spread and quote timestamps not verified. US–Iran effective ceasefire through January 8, 2027: separate contract launched December 31 requires no qualifying U.S. direct military action from Jan 1 Iran time through Jan 8 Iran time; page now lists No and ~$37K lifetime volume, indicating it is no longer an active forward-looking signal. Earlier daily report referenced a different vintage, so do not compare prices. Public Gamma API requests were inaccessible via the research tool. None of these contracts satisfy full quote freshness/liquidity/rules criteria for an actionable risk-index input; no numerical adjustment. Narrow event prices are not world-war probabilities.",
+        "sources": [
+          {
+            "label": "Polymarket, Russia–Ukraine ceasefire by December 31, 2027",
+            "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by?marketSlug=russia-x-ukraine-ceasefire-by-december-31-2027"
+          },
+          {
+            "label": "Polymarket, China invasion of Taiwan by December 31, 2027",
+            "url": "https://polymarket.com/event/will-china-invade-taiwan-by-december-31-2027"
+          },
+          {
+            "label": "Polymarket, US–Iran effective ceasefire through January 8, 2027",
+            "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261231?marketSlug=us-x-iran-effective-ceasefire-continues-through-january-8-2027-20261231"
           }
         ]
       }
     ],
     "watch": [
-      "Cuba retaliation and Russian/Chinese military response",
-      "Finnish investigation and allied decisions",
-      "Ukraine holiday-truce compliance",
-      "Iran talks and maritime security",
-      "Taiwan, Korean and South Asian posture changes",
-      "verified nuclear readiness changes"
+      "Further Iranian retaliation and actual participation by additional states, with independently confirmed outcomes",
+      "Any direct military involvement by China or Russia, and NATO cohesion or crisis contacts",
+      "IAEA safety/access updates and independently verified North Korean strategic alert changes",
+      "Ukraine next holiday ceasefire, prisoner exchanges and confirmed follow-on negotiations",
+      "Actual Gulf oil/shipping flows, insurance costs and first market session after renewed hostilities",
+      "Taiwan and South/East China Sea verified posture changes; India–China and India–Pakistan developments"
     ]
   },
   "methodology": {
